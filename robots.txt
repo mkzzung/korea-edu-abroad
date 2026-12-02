@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mkzzung.github.io/korea-edu-abroad/sitemap.xml
